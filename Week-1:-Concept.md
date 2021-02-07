@@ -25,5 +25,9 @@ Inhoud:
 ### Concept & doelgroep
 Mensen matchen aan de hand van een onderwerp dat ze gemeen hebben.
 
+Concept: Ik wil met deze matching app ervoor zorgen dat mensen met dezelfde interesses met elkaar in contact komen, zo kunnen ze gewoon een gezellig gesprek hebben of van elkaar leren. Bijvoorbeeld een hobby, een taal of een land.
+
+Doelgroep: Mensen die graag een keer met andere praten over dingen waar ze zelf interesse in hebben.
+
 ### Wireframe
 Schets hoe het er ongeveer uit gaat zien.
