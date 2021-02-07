@@ -1,4 +1,9 @@
 # Concept
+Inhoud:
+* Job story's
+* Requirement list
+* Concept & Doelgroep
+* Wireframe
 
 ***
 ### 5 job story's:
