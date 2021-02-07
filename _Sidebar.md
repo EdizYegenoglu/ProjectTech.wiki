@@ -1,29 +1,29 @@
 # ProjectTech
 
 Week 1: Concept
-## Week 2
-## Week 3
-## Week 4
-## Week 5
-## Week 6
-## Week 7
+Week 2
+Week 3
+Week 4
+Week 5
+Week 6
+Week 7
 
 # FrontEnd
 
-## Week 1
-## Week 2
-## Week 3
-## Week 4
-## Week 5
-## Week 6
-## Week 7
+Week 1
+Week 2
+Week 3
+Week 4
+Week 5
+Week 6
+Week 7
 
 # BackEnd
 
-## Week 1
-## Week 2
-## Week 3
-## Week 4
-## Week 5
-## Week 6
-## Week 7
+Week 1
+Week 2
+Week 3
+Week 4
+Week 5
+Week 6
+Week 7
