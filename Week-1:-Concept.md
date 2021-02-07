@@ -1,7 +1,6 @@
 # Concept
 
 ***
-## Week 1
 ### 5 job story's:
 1. Wanneer ik dezelfde hobby heb als iemand anders, wil ik daar over kunnen praten, zodat ik meer leer.
 2. Wanneer ik dezelfde reisbestemming heb met iemand, wil ik daar mee in contact kunnen komen, zodat ik nieuwe ontdekkingen kan doen.
