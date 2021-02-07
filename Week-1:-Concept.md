@@ -17,15 +17,10 @@ Inhoud:
 * Account: 
 > Foto / Naam / Leeftijd / Beroep / Hobby's / Interesses
 * Gebruikers Functies:
-> Matchen
-> Chatten
-> Filteren
-> Zoeken
+> Matchen / Chatten / Filteren / Zoeken
 * Systeem Functies:
-> Rapporteren
-> Account verwijderen
-> Gegevens aanpassen
-> Privacy, vrij of anoniem account
+> Rapporteren / Account verwijderen / Gegevens aanpassen / Privacy, vrij of anoniem account
+
 
 ### Concept & doelgroep
 For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc.
