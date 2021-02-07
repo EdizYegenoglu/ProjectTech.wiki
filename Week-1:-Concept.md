@@ -23,7 +23,7 @@ Inhoud:
 
 
 ### Concept & doelgroep
-For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc.
+Mensen matchen aan de hand van een onderwerp dat ze gemeen hebben.
 
 ### Wireframe
-Create a small wireframe (napkin quality) to roughly sketch out how your interface should look.
+Schets hoe het er ongeveer uit gaat zien.
