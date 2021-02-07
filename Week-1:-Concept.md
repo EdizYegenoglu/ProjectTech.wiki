@@ -2,7 +2,7 @@
 Inhoud:
 * [Job story's](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#5-job-storys)
 * [Requirement List](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#requirement-list)
-* [Concept & Doelgroep](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#Concept-&-Doelgroep)
+* [Concept & Doelgroep](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#concept--doelgroep)
 * [Wireframe](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#Wireframe)
 
 ***
