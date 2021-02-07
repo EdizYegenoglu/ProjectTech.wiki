@@ -7,11 +7,11 @@ Inhoud:
 
 ***
 ### 5 job story's:
-1. Wanneer ik dezelfde hobby heb als iemand anders, wil ik daar over kunnen praten, zodat ik meer leer.
-2. Wanneer ik dezelfde reisbestemming heb met iemand, wil ik daar mee in contact kunnen komen, zodat ik nieuwe ontdekkingen kan doen.
-3. Wanneer ik
-4. Wanneer ik
-5. Wanneer ik
+1. Wanneer ik iemand wil ontmoeten, wil ik van te voren kunnen filteren, zodat ik mensen ontmoet waar ik wat mee gemeen heb.
+2. Wanneer ik met iemand match, wil ik meer informatie over die persoon kunnen zien, zodat ik weet of we iets gemeen hebben om over te praten.
+3. Wanneer ik meer wil leren over een onderwerp, wil ik met iemand die ook met dat onderwerp te maken heeft kunnen matchen, zodat ik er van kan leren.
+4. Wanneer ik niet mijn echte informatie wil vrijgeven, wil ik in staat zijn een soort anoniem account te maken waarop je een willekeurige foto kan gebruiken, zodat ik toch met andere mensen in contact kan komen zonder mijn privacy vrij te geven.
+5. Wanneer ik achteraf toch niet met iemand wil praten, wil ik de match kunnen opheffen, zodat ik geen contact meer hoef met een persoon.
 
 ### Requirement list
 
