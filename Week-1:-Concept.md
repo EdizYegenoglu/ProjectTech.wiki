@@ -14,13 +14,23 @@ Inhoud:
 5. Wanneer ik achteraf toch niet met iemand wil praten, wil ik de match kunnen opheffen, zodat ik geen contact meer hoef met een persoon.
 
 ### Requirement list
-
-gebruiker
-design
-context
-architectuur
-technische aspecten
-performance
+* Account: 
+> Foto
+> Naam
+> Leeftijd
+> Beroep
+> Hobby's
+> Interesses
+* Gebruikers Functies:
+> Matchen
+> Chatten
+> Filteren
+> Zoeken
+* Systeem Functies:
+> Rapporteren
+> Account verwijderen
+> Gegevens aanpassen
+> Privacy, vrij of anoniem account
 
 ### Concept & doelgroep
 For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc.
