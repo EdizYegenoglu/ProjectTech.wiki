@@ -15,12 +15,7 @@ Inhoud:
 
 ### Requirement list
 * Account: 
-* > Foto
-* > Naam
-* > Leeftijd
-* > Beroep
-* > Hobby's
-* > Interesses
+> Foto / Naam / Leeftijd / Beroep / Hobby's / Interesses
 * Gebruikers Functies:
 > Matchen
 > Chatten
