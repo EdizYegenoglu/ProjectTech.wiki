@@ -1,6 +1,6 @@
 # Concept
 Inhoud:
-* Job story's
+* [Job story's](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#5-job-storys)
 * Requirement list
 * Concept & Doelgroep
 * Wireframe
