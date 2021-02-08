@@ -4,3 +4,7 @@ How does require work under the hood?
 What's the difference between dependencies and devDependencies?
 What are the differences between global and local dependencies?
 What tasks can you run with npm run scripts?
+
+nog doen: 
+Wiki updaten
+alles linken aan repository
