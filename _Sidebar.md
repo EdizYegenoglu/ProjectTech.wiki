@@ -20,7 +20,7 @@
 
 # BackEnd
 
-* Week 1
+* [Week 1: Package](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Package)
 * Week 2
 * Week 3
 * Week 4
