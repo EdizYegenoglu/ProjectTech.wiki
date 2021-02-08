@@ -1,1 +1,6 @@
-https://github.com/m93a/filtrex
+https://www.npmjs.com/package/match-sorter
+
+How does require work under the hood?
+What's the difference between dependencies and devDependencies?
+What are the differences between global and local dependencies?
+What tasks can you run with npm run scripts?
