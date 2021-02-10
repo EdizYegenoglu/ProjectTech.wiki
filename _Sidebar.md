@@ -10,7 +10,7 @@
 
 # FrontEnd
 
-* Week 1
+* [Progressive Enhancement Findings](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings)
 * Week 2
 * Week 3
 * Week 4
