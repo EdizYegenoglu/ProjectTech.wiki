@@ -2,6 +2,8 @@ Inhoud:
 * [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#betekenis)
 * [Waarom](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#waarom)
 * [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#bronnen)
+* [Samenvattingen H4, 13 & 14](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#Samenvatting)
+
 
 ***
 ### Betekenis:
@@ -16,3 +18,6 @@ Progressive enhancement helpt je om de applicatie te voor te bereiden als een fu
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
 * Progressive Enhancement: What It Is, And How To Use It? (2009, April 22). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+
+### Samenvatting
