@@ -75,6 +75,30 @@ HTML documenten hebben een head en body.
 Head: informatie OVER het document
 Body: Het document zelf (wat zichtbaar is voor iedereen) 
 
+**The document object model**
+
+
+De data structuur die een browser gebruikt om een document te laten zien heeft de volgende vorm.
+voor elke box is een object.  Dit word het DOM genoemd.
+We noemen een data structure ook wel een boom. Met gebruik van JS kan je de dom beinvloeden. 
+elke node heeft een parentNode property, die verwijst naar de node waar het deel van is, en ook een childNode property, die verwijst naar een array achtig object met de children.
+
+om te navigeren kan je preperties zoals firstChild en lastChild gebruiken.
+Finding elements:
+Elke element node heeft een getElemtbytagname methode. Die pakt alle elementen met die tag name. Hij weergeeft ze als een array achtig object.
+
+om een specifieke node te vinden kan je een ID of Class gebruiken.
+
+Het document aanpassen:
+Om een child node aan een element toe te voegen kan je AppendChild gebruiken, dievoegt het toe aan het eind van de lijst met children. instertBefore doet het zelfde maar dan als eerst.
+Een node kan maar op 1 plek in het document bestaan.
+
+De replaceChild methode is gebruikt om een node te vervangen voor een andere, hier heb je 2 nodes voor nodig.
+
+Hoe een document gezien word kan worden beinvloed door styling, door het toevoegen van styles aan nodes en het samenvoegen van bepaalde nodes. Voorbeelden van style properties zijn color en display. JS kan elementen ook aan een style veranderen.
+
+
+
 
 
 
