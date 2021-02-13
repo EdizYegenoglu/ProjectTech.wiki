@@ -21,7 +21,7 @@
 # BackEnd
 
 * [Week 1: Package](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Package)
-* Week 2
+* [Week 2: Serve & Template](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-Serve-&-template)
 * Week 3
 * Week 4
 * Week 5
