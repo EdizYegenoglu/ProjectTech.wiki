@@ -1,4 +1,4 @@
-Serve:
+**Serve:**
 
 How does the app instance work? What makes it possible you can do things like app.get or app.listen?
 
@@ -6,7 +6,7 @@ What are the req and res parameters?
 
 The server you just wrote. Where does it live?
 
-Template:
+**Template:**
 
 How does express combine the data from the server with the templating engine?
 
