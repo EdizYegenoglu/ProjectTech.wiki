@@ -15,7 +15,7 @@
 
 *add files: git add <filename>
 *git pull: pak van online naar local
-*
+*git log : bekijk alle commits
 
 
 
