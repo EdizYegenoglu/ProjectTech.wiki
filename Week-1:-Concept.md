@@ -31,3 +31,11 @@ Doelgroep: Mensen die graag een keer met andere praten over dingen waar ze zelf 
 
 ### Wireframe
 Schets hoe het er ongeveer uit gaat zien.
+
+
+### dingen die geupdate moeten worden
+Ik ga een zoekfunctie maken om mensen met dezelfde search te laten matchen, bijvoorbeeld je typt in RHCP (red hot chili peppers) en iemand anders doet dat ook dan match je.
+
+benodigheden: form, button
+
+Dingen eromheen in static html. homepagina (waar je gelijk kan zoeken), account? login? chat? 
