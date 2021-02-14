@@ -7,7 +7,17 @@
 
 **Favoriete git commands**
 
-https://github.com/git-tips/tips
+*local repository online zetten:
+1. git status (checken of er iets geupload kan worden)
+2. git add .  (voeg alles toe)
+3. git commit -m"bericht" 
+4. git push origin main
 
-https://github.com/k88hudson/git-flight-rules/
+*add files: git add <filename>
+*git pull: pak van online naar local
+*
+
+
+
+
 
