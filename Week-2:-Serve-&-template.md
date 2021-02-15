@@ -12,12 +12,15 @@ The server you just wrote. Where does it live?
  read there documentation such as pug, ejs or handlebars. 
 
 
-https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=RaddyTheBrand
-
-
-
-
 
 How does express combine the data from the server with the templating engine?
 
 How do partials work? Can you create a folder structure for all the components?
+
+
+
+filmpje over ejs.
+https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=RaddyTheBrand
+
+filmpje over zoekresultaten terugkrijgen.
+https://www.youtube.com/watch?v=VM-2xSaDxJc
