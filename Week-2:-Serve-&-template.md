@@ -12,6 +12,9 @@ The server you just wrote. Where does it live?
  read there documentation such as pug, ejs or handlebars. 
 
 
+https://www.youtube.com/watch?v=A01KtJTv1oc&ab_channel=RaddyTheBrand
+
+
 
 
 
