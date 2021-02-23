@@ -1,7 +1,7 @@
 # ProjectTech
 
 * [Week 1: Concept](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept)
-* Week 2
+* [Git it & building](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-git-it-&-building)
 * Week 3
 * Week 4
 * Week 5
