@@ -11,7 +11,7 @@
 # FrontEnd
 
 * [Week 1: Progressive Enhancement Findings & Samenvattingen](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings)
-* Week 2
+* [Week 2: Artikelen & Codeplan](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-Artikelen-&-codeplan)
 * Week 3
 * Week 4
 * Week 5
