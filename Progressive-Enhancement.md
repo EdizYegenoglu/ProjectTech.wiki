@@ -1,4 +1,4 @@
-Inhoud:
+**Inhoud:**
 * [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#betekenis)
 * [Waarom](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#waarom)
 * [Toepassing](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#toepassing)
