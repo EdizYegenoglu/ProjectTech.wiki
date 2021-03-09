@@ -48,7 +48,7 @@ voorbeeld uit css-tricks.com
 
 de block scope is een subset van een function scope die binnen brackets verklaard moet worden.
 
-### Nested scope
+### Lexical scope (nested scope)
 als een functie in een andere functie zit, heeft de binnenste functie toegang tot de buitenste functie, andersom werkt het niet. Dus de binnenste functie kan wel alles buiten pakken, maar buiten kan niet naar binnen.
 
 
