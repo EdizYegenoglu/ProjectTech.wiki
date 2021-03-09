@@ -1,7 +1,9 @@
 Inhoud:
 * [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#betekenis)
 * [Waarom](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#waarom)
+* [Toepassing](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#toepassing)
 * [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#bronnen)
+
 
 
 ***
@@ -13,6 +15,7 @@ Bij het maken van een web applicatie wil je er normaal gesproken zeker van zijn 
 
 Progressive enhancement helpt je om de applicatie te voor te bereiden als een functioneel systeem met de content als prioriteit, om ervoor te zorgen dat je een stabiele applicatie hebt die op elk apparaat en browser beschikbaar is.
 
+### Toepassing:
 
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
