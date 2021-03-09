@@ -18,9 +18,9 @@ Door een goede fundering te zetten voor je website is het mogelijk voor mensen m
 ### Toepassing:
 Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar. Als we de css en js weer aanzetten krijgen we wel een overzichtelijkere pagina.
 
-![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE.png) --![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE2.png)
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE.png) -----![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE2.png)
 
-![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults.png) -- ![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults2.png)
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults.png) ----- ![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults2.png)
 
 
 ### Bronnen
