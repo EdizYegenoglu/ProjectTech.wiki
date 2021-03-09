@@ -16,7 +16,6 @@
 * [Context](https://github.com/EdizYegenoglu/ProjectTech/wiki/context)
 * [Closure](https://github.com/EdizYegenoglu/ProjectTech/wiki/closure)
 * [Hoisting](https://github.com/EdizYegenoglu/ProjectTech/wiki/hoisting)
-* [Feedback](https://github.com/EdizYegenoglu/ProjectTech/wiki/feedback)
 
 # BackEnd
 
