@@ -20,6 +20,7 @@ de bovenstaande code opgedeeld:
 * var obj > object
 * foo: function() > method
 * 'this' > var obj
+
 In dit voorbeeld is de function() aangeroepen als method van de variabele obj (het object). 'this' is in dit geval de var obj.
 
 ### Context vs Scope:
