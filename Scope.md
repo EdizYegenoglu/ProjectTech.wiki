@@ -42,5 +42,8 @@ als een variable met 'const' of 'let' binnen brackets word verklaard, kunnen ze 
 ![GlobalScope](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/GS5.png)
 de block scope is een subset van een function scope die binnen brackets verklaard moet worden.
 
+### Nested scope
+als een functie in een andere functie zit, heeft de binnenste functie toegang tot de buitenste functie, andersom werkt het niet. Dus de binnenste functie kan wel alles buiten pakken, maar buiten kan niet naar binnen.
+
 
 ### Bronnen
