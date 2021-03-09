@@ -1,6 +1,6 @@
 **Inhoud:**
 * [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/context#betekenis)
-* [Context vs scope](https://github.com/EdizYegenoglu/ProjectTech/wiki/context-vs-scope#betekenis)
+* [Context vs scope](https://github.com/EdizYegenoglu/ProjectTech/wiki/context#betekenis)
 * [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/context#bronnen)
 
 ***
