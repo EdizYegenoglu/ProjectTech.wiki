@@ -6,14 +6,17 @@ Inhoud:
 
 ***
 ### Betekenis:
-Progressive enhancement is het starten met een steen vaste fundering en het toevoegen van verbeteringen wanneer je weet dat bepaalde bezoekende user agents de verbeterde versie aan kunnen.
+Progressive enhancement is een principe die ervoor zorgt dat een programma kan werken op apparaten die niet alle functies ondersteunen. Je focust dus op de ervaring van alle gebruikers en wilt dat iedereen je website kan gebruiken, op welk apparaat dan ook.
+
+De gedachte van progressive enhancement is uit te werken door eerst een applicatie op basis niveau neer te zetten, en dan dingen toe te voegen voor browsers die het wel supporten. Dit niveau bestaat uit alleen HTML, de content is de prioriteit.
+
 
 ### Waarom:
-Bij het maken van een web applicatie wil je er normaal gesproken zeker van zijn dat de applicatie door zo veel mogelijk gebruikers mogelijk gebruikt kunnen worden.
-
-Progressive enhancement helpt je om de applicatie te voor te bereiden als een functioneel systeem met de content als prioriteit, om ervoor te zorgen dat je een stabiele applicatie hebt die op elk apparaat en browser beschikbaar is.
+Bij het maken van een web applicatie wil je er normaal gesproken zeker van zijn dat de applicatie door zo veel mogelijk gebruikers gebruikt kan worden. 
+Door een goede fundering te zetten voor je website is het mogelijk voor mensen met slechte verbinding, of oude apparaten om de website te gebruiken en de nodige informatie eruit te halen.
 
 ### Toepassing:
+Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar.
 
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
