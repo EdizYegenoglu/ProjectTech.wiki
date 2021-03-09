@@ -53,3 +53,6 @@ als een functie in een andere functie zit, heeft de binnenste functie toegang to
 
 
 ### Bronnen
+* Liew, Z. (2019, 17 januari). JavaScript Scope and Closures. Geraadpleegd van https://css-tricks.com/javascript-scope-closures/
+* Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd van https://dmitripavlutin.com/javascript-scope/#7-lexical-scope
+* Rascia, T. (2021, 3 maart). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd van https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript#variable-scope
