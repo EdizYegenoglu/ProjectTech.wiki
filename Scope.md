@@ -1,4 +1,4 @@
-Inhoud:
+**Inhoud:**
 * [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/scope#betekenis)
 * [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/scope#bronnen)
 
