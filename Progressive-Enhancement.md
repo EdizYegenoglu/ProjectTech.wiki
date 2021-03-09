@@ -10,10 +10,16 @@ Progressive enhancement is een principe die ervoor zorgt dat een programma kan w
 
 De gedachte van progressive enhancement is uit te werken door eerst een applicatie op basis niveau neer te zetten, en dan dingen toe te voegen voor browsers die het wel supporten. Dit niveau bestaat uit alleen HTML, de content is de prioriteit.
 
+op een rijtje:
+* basis content & functies toegankelijk voor alle web browsers
+* Semantisch geschreven
+* js en css extern gelinked
+* browserinstellingen van gebruikers worden meegenomen
 
 ### Waarom:
 Bij het maken van een web applicatie wil je er normaal gesproken zeker van zijn dat de applicatie door zo veel mogelijk gebruikers gebruikt kan worden. 
 Door een goede fundering te zetten voor je website is het mogelijk voor mensen met slechte verbinding, of oude apparaten om de website te gebruiken en de nodige informatie eruit te halen.
+
 
 ### Toepassing:
 Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar. Als we de css en js weer aanzetten krijgen we wel een overzichtelijkere pagina.
@@ -30,3 +36,4 @@ Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de cs
 * Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). Geraadpleegd van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 * Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 * The beauty of progressive enhancement. (2020, 28 april). Geraadpleegd van https://www.matuzo.at/blog/beauty-of-progressive-enhancement/
+* Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Geraadpleegd van https://en.wikipedia.org/wiki/Progressive_enhancement
