@@ -18,6 +18,7 @@ Door een goede fundering te zetten voor je website is het mogelijk voor mensen m
 ### Toepassing:
 Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar.
 
+
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
 * Progressive Enhancement: What It Is, And How To Use It? (2009, April 22). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
