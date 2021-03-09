@@ -1,10 +1,8 @@
 Inhoud:
-* [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#betekenis)
-* [Waarom](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#waarom)
-* [Toepassing](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#toepassing)
-* [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings#bronnen)
-
-
+* [Betekenis](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancements#betekenis)
+* [Waarom](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#waarom)
+* [Toepassing](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#toepassing)
+* [Bronnen](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement#bronnen)
 
 ***
 ### Betekenis:
