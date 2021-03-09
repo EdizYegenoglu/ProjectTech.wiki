@@ -17,7 +17,10 @@ Door een goede fundering te zetten voor je website is het mogelijk voor mensen m
 
 ### Toepassing:
 Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar.
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE.png)
 
+Als we de css en js weer aanzetten krijgen we wel een overzichtelijkere pagina.
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE2.png)
 
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
