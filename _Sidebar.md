@@ -10,13 +10,13 @@
 
 # FrontEnd
 
-* [Week 1: Progressive Enhancement Findings](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Progressive-Enhancement-Findings)
-* [Week 2: Codeplan](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-codeplan)
-* [Week 3: feedback &...](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-3:-feedback)
-* Week 4
-* Week 5
-* Week 6
-* Week 7
+* [Progressive Enhancement](https://github.com/EdizYegenoglu/ProjectTech/wiki/Progressive-Enhancement)
+* [Codeplan](https://github.com/EdizYegenoglu/ProjectTech/wiki/codeplan)
+* [Scope](https://github.com/EdizYegenoglu/ProjectTech/wiki/scope)
+* [Context](https://github.com/EdizYegenoglu/ProjectTech/wiki/context)
+* [Closure](https://github.com/EdizYegenoglu/ProjectTech/wiki/closure)
+* [Hoisting](https://github.com/EdizYegenoglu/ProjectTech/wiki/hoisting)
+* [Feedback](https://github.com/EdizYegenoglu/ProjectTech/wiki/feedback)
 
 # BackEnd
 
