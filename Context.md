@@ -21,9 +21,6 @@ foo: function() > method
 'this' > var obj
 In dit voorbeeld is de function() aangeroepen als method van de variabele obj (het object). 'this' is in dit geval de var obj.
 
-
-'dit' is ingesteld op het object waarop de methode wordt aangeroepen:
-
 ### Context vs Scope:
 context en scope zijn niet het zelfde. elke functie heeft zowel een scope als een context gerelateerd. 
 scope is function-gebasseerd terwijl context juist object-gebasseerd is. 
