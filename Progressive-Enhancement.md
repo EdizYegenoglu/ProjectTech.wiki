@@ -16,13 +16,17 @@ Bij het maken van een web applicatie wil je er normaal gesproken zeker van zijn 
 Door een goede fundering te zetten voor je website is het mogelijk voor mensen met slechte verbinding, of oude apparaten om de website te gebruiken en de nodige informatie eruit te halen.
 
 ### Toepassing:
-Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar.
-![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE.png)
+Bij mijn matching app is progressive enhancement ook toe te passen. Als ik de css en js uitzet is de functie nog bruikbaar. Als we de css en js weer aanzetten krijgen we wel een overzichtelijkere pagina.
 
-Als we de css en js weer aanzetten krijgen we wel een overzichtelijkere pagina.
-![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE2.png)
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE.png) --![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PE2.png)
+
+![PEbasis](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults.png) -- ![PElaag](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/PEresults2.png)
+
 
 ### Bronnen
 * Abati, A. (2019, October 11). A quick introduction to progressive enhancement. LogRocket Blog. https://blog.logrocket.com/a-quick-introduction-to-progressive-enhancement/
-* Progressive Enhancement: What It Is, And How To Use It? (2009, April 22). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-
+* How can one display images side by side in a GitHub README.md? (2014, 20 juni). Geraadpleegd van https://stackoverflow.com/questions/24319505/how-can-one-display-images-side-by-side-in-a-github-readme-md
+* Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? Geraadpleegd van https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
+* Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). Geraadpleegd van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Geraadpleegd van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* The beauty of progressive enhancement. (2020, 28 april). Geraadpleegd van https://www.matuzo.at/blog/beauty-of-progressive-enhancement/
