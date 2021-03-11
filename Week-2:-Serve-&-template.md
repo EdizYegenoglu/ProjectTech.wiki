@@ -15,11 +15,6 @@ laat je gebruik maken van HTML markup met js. Het werkt zoals we gewend zijn.
 handlebars gebruikt met templating {{ template }} om te linken
 
 
-
-How does express combine the data from the server with the templating engine?
-
-How do partials work? Can you create a folder structure for all the components?
-
 ### bronnen
 * EJS: (2012, 13 juni). Geraadpleegd van https://stackoverflow.com/questions/11024840/ejs-versus
 * EJS vs Handlebars.js vs Pug | What are the differences? (z.d.). Geraadpleegd van https://stackshare.io/stackups/ejs-vs-handlebars-vs-pug
