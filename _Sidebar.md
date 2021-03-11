@@ -27,6 +27,4 @@
 * Week 6
 * Week 7
 
-# Overig onderzoek
-* [research](https://github.com/EdizYegenoglu/ProjectTech/wiki/research)
 
