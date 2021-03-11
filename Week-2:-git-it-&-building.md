@@ -17,6 +17,12 @@
 *git pull: pak van online naar local
 *git log : bekijk alle commits
 
+https://www.youtube.com/watch?v=Je5w18nn-e8&list=PLu8EoSxDXHP7v7K5nZSMo9XWidbJ_Bns3
+https://www.katacoda.com/courses/git
+https://github.com/git-tips/tips
+https://github.com/k88hudson/git-flight-rules/
+https://chris.beams.io/posts/git-commit/
+
 
 
 
