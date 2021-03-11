@@ -1,10 +1,3 @@
-**Serve:**
-
-How does the app instance work? What makes it possible you can do things like app.get or app.listen?
-
-What are the req and res parameters?
-
-The server you just wrote. Where does it live?
 
 **Template:**
 
