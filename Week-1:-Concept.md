@@ -2,7 +2,9 @@
 Inhoud:
 * [Job story's](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#5-job-storys)
 * [Requirement List](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#requirement-list)
-* [Concept & Doelgroep](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#concept--doelgroep)
+* [Doelgroep](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#Doelgroep)
+* [Concept](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#concept)
+
 * [Wireframe](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#Wireframe)
 
 ***
@@ -13,29 +15,35 @@ Inhoud:
 4. Wanneer ik niet mijn echte informatie wil vrijgeven, wil ik in staat zijn een soort anoniem account te maken waarop je een willekeurige foto kan gebruiken, zodat ik toch met andere mensen in contact kan komen zonder mijn privacy vrij te geven.
 5. Wanneer ik achteraf toch niet met iemand wil praten, wil ik de match kunnen opheffen, zodat ik geen contact meer hoef met een persoon.
 
+De 3e job story is te realiseren met een filter. Mensen willen graag zelf kiezen wat ze te zien krijgen, daarom wil ik ze de optie geven om zelf ook input te geven waar ze naar zoeken inplaats van een vaste aantal opties.
+
 ### Requirement list
-* Account: 
-> Foto / Naam / Leeftijd / Beroep / Hobby's / Interesses
-* Gebruikers Functies:
-> Matchen / Chatten / Filteren / Zoeken
+* Account (in de database): 
+> In het account: Foto / Naam / Leeftijd / Beroep / Hobby's / Interesses.
+
+> Met de nadruk op de foto, naam en interesses. De interesses kan op gefilterd worden en dat moet resulteren in een foto met naam zodat je weet waar je mee te maken hebt.
+
+* Gebruikers Functies in mijn feature:
+> Filteren / Zoeken
+
 * Systeem Functies:
-> Rapporteren / Account verwijderen / Gegevens aanpassen / Privacy, vrij of anoniem account
+> Navigeren, een zoekgeschiedenis bijhouden en suggesties geven.
 
+* Benodigheden:
+> * Account in database met: naam, onderwerp en foto
+> * zoekpagina: form
+> * resultaten: list + form voor andere onderwerpen zoeken
+> * geschiedenis: list
 
-### Concept & doelgroep
+### Doelgroep
+Specifiek: Mensen die iets van elkaar willen leren op een vakgebied.
+Globaal: Ook te gebruiken voor mensen die sociale contacten willen opdoen die bij hun hobby's passen.
+
+### Concept
 Mensen matchen aan de hand van een onderwerp dat ze gemeen hebben.
 
-Concept: Ik wil met deze matching app ervoor zorgen dat mensen met dezelfde interesses met elkaar in contact komen, zo kunnen ze gewoon een gezellig gesprek hebben of van elkaar leren. Bijvoorbeeld een hobby, een taal of een land.
+Ik wil met deze matching app ervoor zorgen dat mensen met dezelfde interesses met elkaar in contact komen, zo kunnen ze gewoon een gezellig gesprek hebben of van elkaar leren. Bijvoorbeeld een hobby, een taal of een land.
 
-Doelgroep: Mensen die graag een keer met andere praten over dingen waar ze zelf interesse in hebben.
 
 ### Wireframe
 Schets hoe het er ongeveer uit gaat zien.
-
-
-### dingen die geupdate moeten worden
-Ik ga een zoekfunctie maken om mensen met dezelfde search te laten matchen, bijvoorbeeld je typt in RHCP (red hot chili peppers) en iemand anders doet dat ook dan match je.
-
-benodigheden: form, button
-
-Dingen eromheen in static html. homepagina (waar je gelijk kan zoeken), account? login? chat? 
