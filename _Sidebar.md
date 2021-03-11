@@ -2,11 +2,11 @@
 
 * [Week 1: Concept](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept)
 * [Week 2: Git it & building](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-git-it-&-building)
-* weeek3
-* Week 4
-* Week 5
-* Week 6
-* Week 7
+* [Week 3](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-3)
+* [Week 4](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-4)
+* [Week 5](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-5)
+* [Week 6](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-6)
+* [Week 7](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-7)
 
 # FrontEnd
 
