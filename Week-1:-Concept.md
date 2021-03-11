@@ -47,3 +47,6 @@ Ik wil met deze matching app ervoor zorgen dat mensen met dezelfde interesses me
 
 ### Wireframe
 ![wireframe](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/wireframe.png)
+
+### bronnen
+Wes Bos. (2015, 9 april). Command Line Basics – Command Line Power User (2/11). Geraadpleegd van https://www.youtube.com/watch?v=DP218aBHm1Q
