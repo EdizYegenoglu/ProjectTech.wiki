@@ -14,6 +14,8 @@ Beste bronnen:
 * https://www.youtube.com/watch?v=MxfxiR8TVNU&ab_channel=JonnyKalambay
 * https://www.youtube.com/watch?v=xxua85cCiT0&ab_channel=HaryPhamDev
 
+***
+
 * Configuration and Config Vars | Heroku Dev Center. (z.d.). Geraadpleegd van https://devcenter.heroku.com/articles/config-vars#view-current-config-var-values
 * Connecting Heroku App to Atlas MongoDB Cloud service. (2017, 10 februari). Geraadpleegd van https://stackoverflow.com/questions/42159175/connecting-heroku-app-to-atlas-mongodb-cloud-service
 * Doubrovkine, D. & Daniel Doubrovkine Site GitHub @dblockdotorg. (2012, 15 november). How to Monitor 503s and Timeout Requests on Heroku - Artsy Engineering. Geraadpleegd van https://artsy.github.io/blog/2012/11/15/how-to-monitor-503s-and-timeout-on-heroku/#:%7E:text=What%20does%20503%20mean%3F,the%20application%20failed%20to%20boot.
