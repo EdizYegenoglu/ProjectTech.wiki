@@ -1,4 +1,3 @@
-
 Inhoud:
 * [Committing files](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#committing-files)
 * [Favoriete git commands](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept#favoriete-git-commands)
