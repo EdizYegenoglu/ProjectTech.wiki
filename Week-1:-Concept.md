@@ -46,4 +46,4 @@ Ik wil met deze matching app ervoor zorgen dat mensen met dezelfde interesses me
 
 
 ### Wireframe
-Schets hoe het er ongeveer uit gaat zien.
+![wireframe](https://github.com/EdizYegenoglu/ProjectTech/blob/main/wiki/wireframe.png)
