@@ -21,7 +21,7 @@
 
 * [Week 1: Package](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Package)
 * [Week 2: Serve & Template](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-Serve-&-template)
-* [Week 3: input & connect](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-input-&-connect)
+* [Week 3: input & connect](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-3:-input-&-connect)
 * Week 4
 * Week 5
 * Week 6
