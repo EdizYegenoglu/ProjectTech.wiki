@@ -1,5 +1,5 @@
 Inhoud:
-* [.....](https://github.com/EdizYegenoglu/ProjectTech/wiki/Allest#.....)
+* [.....](https://github.com/EdizYegenoglu/ProjectTech/wiki/Alles#.....)
 
 
 ***
