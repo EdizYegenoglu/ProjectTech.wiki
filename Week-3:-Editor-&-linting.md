@@ -18,9 +18,11 @@ Ik gebruik zelf 'Dark+ (Default Dark)'. Ik vind dit fijn werken omdat er geen ge
 Ik heb niet heel veel aan de settings veranderd, aangezien sommige programma's wel eens crashen heb ik altijd autosave aanstaan, ondanks dat je constant bestanden opslaat voor de veranderingen. Tussendoor upload ik zelf veel op github om een verlies te vermijden.
 
 ### Text Editors Extensions
-In VS Code kan je makkelijk extensions downloaden en ze aan of uit zetten. De beste extension is Emmet, die zorgt ervoor dat je niet alles zelf hoeft te schrijven. als je bijvoorbeeld een paragraaf wilt schrijven hoef je maar 'p' en 'enter' te drukken en het zet ``<p> </p>`` voor je neer. om mijn code netjes te houden heb ik ESlint. Voor dit project heb ik ook een EJS language extension gedownload zodat de VS Code ejs herkend.
+In VS Code kan je makkelijk extensions downloaden en ze aan of uit zetten. De beste extension is Emmet, die zorgt ervoor dat je niet alles zelf hoeft te schrijven. als je bijvoorbeeld een paragraaf wilt schrijven hoef je maar 'p' en 'enter' te drukken en het zet ``<p> </p>`` voor je neer. om mijn code netjes te houden heb ik prettier en ESlint. Voor dit project heb ik ook een EJS language extension gedownload zodat de VS Code ejs herkend.
 
 ### CLI's and configurations
+Command Line Interface, Je terminal is zo een interface. Hiermee kan je opdrachten naar je computer sturen.
+Binnen dit project maak ik constant gebruik van de CLI, met commando's zoals ``cd /..`` verplaats ik me door mappen. Ik heb in mijn package.json node app.js als start neergezet zodat ik in de CLI alleen maar ``npm start`` hoef te typen om mijn server te starten.
 
 ### bronnen
 * The Coding Train. (2018, 13 maart). Linting with ESLint. Geraadpleegd van https://www.youtube.com/watch?v=clzTwZgMlqE&ab_channel=TheCodingTrain
