@@ -2,7 +2,7 @@
 
 * [Week 1: Concept](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-1:-Concept)
 * [Week 2: Git it & building](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-2:-git-it-&-building)
-* [Week 3: linting](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-3:-linting)
+* [Week 3: Editor & linting](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-3:-Editor-&-linting)
 * [Week 4: deploy](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-4:-deploy)
 * [Week 5](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-5)
 * [Week 6](https://github.com/EdizYegenoglu/ProjectTech/wiki/Week-6)
